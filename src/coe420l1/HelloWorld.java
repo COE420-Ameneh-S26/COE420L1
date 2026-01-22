@@ -1,11 +1,16 @@
 package coe420l1;
 
 public class HelloWorld {
-
-	public static void main(String[] args) {
-		// TODO Auto-generated method stub
-		System.out.println("Hello World");
-
+	
+	public static void featureB() {
+	    System.out.println("Feature B added by Member B");
 	}
 
+	public static void main(String[] args) {
+		// Calling the new feature here:
+		featureB(); 
+		
+		System.out.println("Hello World");
+	}
 }
+
